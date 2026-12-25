@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+.env
+.streamlit/secrets.toml
+# Competition data — pending redistribution permission
+*.csv
+cost_sheet.json
