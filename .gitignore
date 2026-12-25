@@ -6,4 +6,5 @@ __pycache__/
 .streamlit/secrets.toml
 # Competition data — pending redistribution permission
 *.csv
+!dashboard_data.csv
 cost_sheet.json
